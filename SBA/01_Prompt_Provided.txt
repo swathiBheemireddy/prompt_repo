@@ -1,0 +1,2 @@
+Scenario :
+As a Software Engineering: Write a guide on how to build a basic resume website using HTML and CSS. 

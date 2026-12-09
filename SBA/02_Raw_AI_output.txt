@@ -1,0 +1,9 @@
+Objective:
+Act as a Senior Software Engineer onboarding a junior developer. 
+Write a clear, beginner-friendly step-by-step guide on how to build a basic personal resume website using HTML5 and CSS3 in Visual Studio Code.
+
+Inputs:
+1. Setting up the project folder (resume-site) with index.html, style.css, and an images folder.
+2. Writing semantic HTML for Header/Contact, Objective, Experience, Education, and Skills, including a local profile photo.
+3. Styling the page with CSS3 (fonts, colors, spacing, and layout) and linking style.css to index.html.
+4. Adding personal details and testing the page in a web browser.

@@ -1,0 +1,47 @@
+Suggested Polished Version By Gemin:
+
+Step 1: Set Up Your Project
+
+    a.Create a new folder for your project (for example, resume-site).
+
+    b.Inside resume-site, create two files—index.html (for page structure) and style.css (for styling)—plus an images folder for your profile photo.
+
+    c.Open the folder in a code editor such as VS Code or Notepad++.
+
+Step 2: Write the HTML Structure (index.html)
+
+    a.Add standard HTML5 boilerplate (<!DOCTYPE html>, <html lang="en">, <head>, <body>) and link style.css inside <head>.
+
+    b.Create sections for your profile header, objective, work experience, education, and skills.
+
+Step 3: Style the Page with CSS (style.css)
+
+    a.Open style.css and set base typography (font family, font size, line height), background/text colors, and spacing.
+
+    b.Style section containers and skill tags so the page is clean and easy to scan.
+
+Step 4: Add Your Content
+    a.Replace the placeholder text with your real details:
+
+    b.Profile photo (saved in your images folder with descriptive alt text)
+
+    c.Full name, target role/title, and contact information
+
+    d.Objective or summary statement
+
+    f.Work experience (company, role, dates, and concise bullet points)
+
+    g.Education (degree, institution, and dates)
+
+    h.Skills (list or tag badges)
+
+    i.cerifications(Eg:AWS,python etc)
+
+    j.References
+    
+Step 5: Test and Refine
+   
+    a.testing app
+    b.verify and validate problems
+    c.feedback 
+   
